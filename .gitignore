@@ -1,0 +1,36 @@
+# -----------------------------------------------------------------------------
+# DEFAULT-DENY .gitignore
+#
+# Git ignores EVERY file unless it matches one of the "!" lines below, so
+# other data files, outputs, .RData and .Rhistory can't be added by accident.
+# The one shared data file is allowed by its exact name (approved for sharing
+# under the University of Toronto ethics approval). Any other file type or data
+# file must be added here on purpose, after discussion.
+# -----------------------------------------------------------------------------
+
+# 1. Ignore everything...
+*
+
+# 2. ...but still look inside folders...
+!*/
+
+# 3. ...and allow only these files:
+!.gitignore
+!README.md
+!LICENSE
+!LICENSE.md
+!CITATION.cff
+!*.R
+!*.Rmd
+!*.qmd
+!*.Rproj
+!renv.lock
+!ASC_data/eCB_ASC_LMM_FINAL_long_format_data.csv
+!ASC_data/eCB_ASC_LMM_FINAL_long_format_key.csv
+
+# 4. Never these, even if a rule above would allow them:
+.Rproj.user/
+.git/
+renv/library/
+**/raw_data/
+**/output/
