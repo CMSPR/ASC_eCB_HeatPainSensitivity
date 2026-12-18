@@ -1,0 +1,34 @@
+Key to the Data Sheet,,,
+"One row per heat stimulus: 48 participants × 24 stimuli = 1,152 rows. ",,,
+,,,
+Columns,,,
+Column,Meaning,Unit or type,Notes
+ID,Participant number,"Number, 1–48",Randomly reassigned; not the original study ID.
+Sex,Self-reported sex,Category,Male; Female. Same value on all 24 of a participant's rows.
+SNP,FAAH C385A genotype (rs324420),Category,C385A = A-allele carrier (A/A or A/C); NOT C385A = non-carrier (C/C). Same value on all 24 of a participant's rows.
+DFAQ,"Cannabis use, from the DFAQ-CU questionnaire",Category,Never = has never used cannabis; Use = current use (in the past 6 months) or previous use (before that). Same value on all 24 of a participant's rows.
+Site,Skin site stimulated on the dominant volar forearm,"Number, 1–8","Eight separate 30 × 30 mm sites; three stimuli per site, one high, one medium, one low (see Figure 2 of the manuscript)."
+Temperature,Temperature of the heat stimulus,°C,"The first three stimuli were 41, 44 and 47°C for every participant; the rest were set individually by the ASC procedure. Capped at 49.5°C."
+Pain Rating,Pain intensity reported straight after the stimulus,"vNRS, 0–10","0 = no sensation; 1 = warmth, heat or hot, but not painful; 2 = start of pain sensation; 5 = moderately painful; 8 = maximum amount of pain the person is willing to experience; 10 = most imaginable pain."
+Baseline 2AG,Baseline serum 2-AG,pmol/mL,Blood sample taken before the ASC. Same value on all 24 of a participant's rows.
+Baseline AEA,Baseline serum AEA,pmol/mL,As above.
+Baseline PEA,Baseline serum PEA,pmol/mL,As above.
+Baseline OEA,Baseline serum OEA,pmol/mL,As above.
+Baseline FAAH Substrates,FAAH substrate composite,"Component score (mean 0, SD 1)","Principal component of zAEA, zPEA and zOEA. Higher = higher substrate levels. Same value on all 24 of a participant's rows."
+z2AG,"Baseline 2-AG, standardised",z-score,"(value ? mean) ÷ SD, calculated across the 48 participants."
+zAEA,"Baseline AEA, standardised",z-score,As above.
+zPEA,"Baseline PEA, standardised",z-score,As above.
+zOEA,"Baseline OEA, standardised",z-score,As above.
+,,,
+Abbreviations,,,
+Abbreviation,Meaning,,
+2-AG,2-Arachidonoylglycerol,,
+AEA,Anandamide (N-arachidonoylethanolamine),,
+ASC,Adaptive staircase calibration,,
+DFAQ-CU,"Daily Sessions, Frequency, Age of Onset, and Quantity of Cannabis Use Inventory",,
+FAAH,Fatty acid amide hydrolase,,
+OEA,Oleoylethanolamide,,
+PEA,Palmitoylethanolamide,,
+SD,Standard deviation,,
+SNP,Single nucleotide polymorphism,,
+vNRS,Verbal numerical rating scale,,
