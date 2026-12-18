@@ -5,7 +5,7 @@ Analysis code for: Baseline Circulating FAAH Substrate Levels are Associated wit
 
 This repository contains the analysis pipeline and anonymised data used in the paper:
 
-1. An R script (`/ASC_analysis/eCB_ASC_analysis.R`) that reproduces all reported analyses: the principal component analysis of the FAAH substrates (AEA, PEA, OEA), the linear mixed models of the temperature–pain relationship and their comparison, the robustness and validation analyses (two-stage regression, censoring and calibration checks, leave-one-participant-out, cross-validation), the FAAH C385A genotype and group comparisons, and the power calculations.
+1. An R script (`/ASC_eCB_analysis/eCB_ASC_analysis.R`) that reproduces all reported analyses: the principal component analysis of the FAAH substrates (AEA, PEA, OEA), the linear mixed models of the temperature–pain relationship and their comparison, the robustness and validation analyses (two-stage regression, censoring and calibration checks, leave-one-participant-out, cross-validation), the FAAH C385A genotype and group comparisons, and the power calculations.
 2. The anonymised data file (`/ASC_data/eCB_ASC_LMM_FINAL_long_format_data.csv`) on which the script runs.
 3. A data dictionary (`/ASC_data/eCB_ASC_LMM_FINAL_long_format_key.csv`) describing each column of the data file, its units and its coding.
 
