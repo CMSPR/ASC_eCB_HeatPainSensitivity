@@ -6,8 +6,8 @@ Analysis code for: Baseline Circulating FAAH Substrate Levels are Associated wit
 This repository contains the analysis pipeline and anonymised data used in the paper:
 
 1. An R script (`/ASC_eCB_analysis/eCB_ASC_analysis.R`) that reproduces all reported analyses: the principal component analysis of the FAAH substrates (AEA, PEA, OEA), the linear mixed models of the temperature–pain relationship and their comparison, the robustness and validation analyses (two-stage regression, censoring and calibration checks, leave-one-participant-out, cross-validation), the FAAH C385A genotype and group comparisons, and the power calculations.
-2. The anonymised data file (`/ASC_data/eCB_ASC_LMM_FINAL_long_format_data.csv`) on which the script runs.
-3. A data dictionary (`/ASC_data/eCB_ASC_LMM_FINAL_long_format_key.csv`) describing each column of the data file, its units and its coding.
+2. The anonymised data file (`/ASC_eCB_data/eCB_ASC_LMM_FINAL_long_format_data.csv`) on which the script runs.
+3. A data dictionary (`/ASC_eCB_data/eCB_ASC_LMM_FINAL_long_format_key.csv`) describing each column of the data file, its units and its coding.
 
 ## Running the analysis
 
@@ -17,11 +17,11 @@ Requires R (version 4.x) and the packages `lme4`, `lmerTest`, `emmeans`, `pbkrte
 install.packages(c("lme4", "lmerTest", "emmeans", "pbkrtest", "psych"))
 ```
 
-Open `/ASC_analysis/eCB_ASC_analysis.R` in RStudio, choose **Session > Set Working Directory > To Source File Location**, and run the whole script. It reads the data from `/ASC_data/` automatically. The full run takes several minutes, mostly for the profile confidence intervals, leave-one-out refits and cross-validation. Random fold assignment uses `set.seed(123)`.
+Open `/ASC_eCB_analysis/eCB_ASC_analysis.R` in RStudio, choose **Session > Set Working Directory > To Source File Location**, and run the whole script. It reads the data from `/ASC_eCB_data/` automatically. The full run takes several minutes, mostly for the profile confidence intervals, leave-one-out refits and cross-validation. Random fold assignment uses `set.seed(123)`.
 
 ## Data
 
-`/ASC_data/eCB_ASC_LMM_FINAL_long_format_data.csv` holds one row per heat stimulus: 48 healthy adult participants × 24 stimuli = 1,152 rows. Each participant's baseline measures are repeated on all 24 of their rows. The columns are described below and in `/ASC_data/eCB_ASC_LMM_FINAL_long_format_key.csv`.
+`/ASC_eCB_data/eCB_ASC_LMM_FINAL_long_format_data.csv` holds one row per heat stimulus: 48 healthy adult participants × 24 stimuli = 1,152 rows. Each participant's baseline measures are repeated on all 24 of their rows. The columns are described below and in `/ASC_eCB_data/eCB_ASC_LMM_FINAL_long_format_key.csv`.
 
 | Column | Meaning | Unit or type | Notes |
 |---|---|---|---|
